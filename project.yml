@@ -1,0 +1,81 @@
+name: VisualMenu
+options:
+  bundleIdPrefix: com.alenewport
+  deploymentTarget: { iOS: "26.0" }
+  developmentLanguage: en
+  createIntermediateGroups: true
+  groupSortPosition: top
+configs: { Debug: debug, Release: release }
+configFiles: { Debug: Config/Shared.xcconfig, Release: Config/Shared.xcconfig }
+packages:
+  MenuCore: { path: Packages/MenuCore }
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1,2"
+targets:
+  VisualMenu:
+    type: application
+    platform: iOS
+    sources: [VisualMenu]
+    dependencies: [{ package: MenuCore }]
+    settings:
+      base:
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        PRODUCT_NAME: VisualMenu
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: VisualMenu/Info.plist
+    info:
+      path: VisualMenu/Info.plist
+      properties:
+        CFBundleDisplayName: Visual Menu
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleLocalizations: [en, es]
+        LSApplicationCategoryType: public.app-category.food-and-drink
+        UILaunchScreen: { UIColorName: LaunchBackground }
+        UIApplicationSceneManifest: { UIApplicationSupportsMultipleScenes: true }
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        NSCameraUsageDescription: Visual Menu uses the camera to scan restaurant menus and QR codes. Pages are read on your device.
+        ITSAppUsesNonExemptEncryption: false
+        ImageAPIHost: $(IMAGE_API_HOST)
+        APIContact: $(API_CONTACT)
+        PrivacyPolicyLocation: $(PRIVACY_POLICY_HOST_PATH)
+        SupportLocation: $(SUPPORT_HOST_PATH)
+  VisualMenuTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [VisualMenuTests]
+    dependencies: [{ target: VisualMenu }, { package: MenuCore }]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.alenewport.visualmenu.tests
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+  VisualMenuUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [VisualMenuUITests]
+    dependencies: [{ target: VisualMenu }]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.alenewport.visualmenu.uitests
+schemes:
+  VisualMenu:
+    build: { targets: { VisualMenu: all } }
+    run: { config: Debug }
+    test:
+      config: Debug
+      targets:
+        - { name: VisualMenuTests, parallelizable: true }
+        - { name: VisualMenuUITests, parallelizable: false }
+    profile: { config: Release }
+    archive: { config: Release }

@@ -1,0 +1,3117 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld dishes": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld dish"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld dishes"
+                }
+              }
+            }
+          }
+        },
+        "es": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld plato"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld platos"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld dishes found": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld dish found"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld dishes found"
+                }
+              }
+            }
+          }
+        },
+        "es": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld plato encontrado"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld platos encontrados"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld of %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld"
+          }
+        }
+      }
+    },
+    "AI Illustrations": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ilustraciones con IA"
+          }
+        }
+      }
+    },
+    "AI illustrations are off until you allow them. They send a dish’s name, description and cuisine to our server, which passes them to an image model.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las ilustraciones con IA están desactivadas hasta que las permitas. Envían el nombre, la descripción y el tipo de cocina de un plato a nuestro servidor, que los pasa a un modelo de imágenes."
+          }
+        }
+      }
+    },
+    "AI image": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imagen con IA"
+          }
+        }
+      }
+    },
+    "AI-generated illustration": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ilustración generada con IA"
+          }
+        }
+      }
+    },
+    "About the picture": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sobre la imagen"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir"
+          }
+        }
+      }
+    },
+    "Add Dish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir plato"
+          }
+        }
+      }
+    },
+    "Add Pages": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir páginas"
+          }
+        }
+      }
+    },
+    "Add Price": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir precio"
+          }
+        }
+      }
+    },
+    "Add dishes from the More menu.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade platos desde el menú Más."
+          }
+        }
+      }
+    },
+    "Add to Favorites": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir a favoritos"
+          }
+        }
+      }
+    },
+    "Add to favorites": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir a favoritos"
+          }
+        }
+      }
+    },
+    "Added": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadida"
+          }
+        }
+      }
+    },
+    "Added by you.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadida por ti."
+          }
+        }
+      }
+    },
+    "All checked": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo revisado"
+          }
+        }
+      }
+    },
+    "Allergies or a strict diet? Always check with the restaurant staff. This app can’t tell what is safe for you.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Alergias o una dieta estricta? Consulta siempre al personal del restaurante. Esta app no puede saber qué es seguro para ti."
+          }
+        }
+      }
+    },
+    "Allow AI Illustrations": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir ilustraciones con IA"
+          }
+        }
+      }
+    },
+    "American": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estadounidense"
+          }
+        }
+      }
+    },
+    "Amount": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importe"
+          }
+        }
+      }
+    },
+    "Argentinian": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Argentina"
+          }
+        }
+      }
+    },
+    "Austrian": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Austriaca"
+          }
+        }
+      }
+    },
+    "Author": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autoría"
+          }
+        }
+      }
+    },
+    "Basque": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vasca"
+          }
+        }
+      }
+    },
+    "Brazilian": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brasileña"
+          }
+        }
+      }
+    },
+    "British": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Británica"
+          }
+        }
+      }
+    },
+    "Camera": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cámara"
+          }
+        }
+      }
+    },
+    "Canarian": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canaria"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Catalan": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catalana"
+          }
+        }
+      }
+    },
+    "Celery": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apio"
+          }
+        }
+      }
+    },
+    "Change": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambiar"
+          }
+        }
+      }
+    },
+    "Change Photo": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambiar foto"
+          }
+        }
+      }
+    },
+    "Check %lld dishes": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Check %lld dish"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Check %lld dishes"
+                }
+              }
+            }
+          }
+        },
+        "es": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Revisar %lld plato"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Revisar %lld platos"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Check Dishes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisar platos"
+          }
+        }
+      }
+    },
+    "Check your connection or pick another one.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprueba la conexión o elige otra."
+          }
+        }
+      }
+    },
+    "Chinese": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "China"
+          }
+        }
+      }
+    },
+    "Choose": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elegir"
+          }
+        }
+      }
+    },
+    "Choose Photos": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elegir fotos"
+          }
+        }
+      }
+    },
+    "Clear Filters": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar filtros"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar"
+          }
+        }
+      }
+    },
+    "Compare": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparar"
+          }
+        }
+      }
+    },
+    "Compare With": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparar con"
+          }
+        }
+      }
+    },
+    "Contains %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contiene %@"
+          }
+        }
+      }
+    },
+    "Couldn’t load a photo. Try again": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo cargar una foto. Reintentar"
+          }
+        }
+      }
+    },
+    "Create with Image Playground": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear con Image Playground"
+          }
+        }
+      }
+    },
+    "Crustaceans": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crustáceos"
+          }
+        }
+      }
+    },
+    "Cuban": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cubana"
+          }
+        }
+      }
+    },
+    "Cuisine, judging by the dishes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cocina, a juzgar por los platos"
+          }
+        }
+      }
+    },
+    "Currency": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moneda"
+          }
+        }
+      }
+    },
+    "Dairy-free": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin lácteos"
+          }
+        }
+      }
+    },
+    "Delete All Menus": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar todas las cartas"
+          }
+        }
+      }
+    },
+    "Delete Dish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar plato"
+          }
+        }
+      }
+    },
+    "Delete Menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar carta"
+          }
+        }
+      }
+    },
+    "Delete all menus?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar todas las cartas?"
+          }
+        }
+      }
+    },
+    "Delete this dish?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar este plato?"
+          }
+        }
+      }
+    },
+    "Delete this menu?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar esta carta?"
+          }
+        }
+      }
+    },
+    "Description": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descripción"
+          }
+        }
+      }
+    },
+    "Dish photos": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotos de platos"
+          }
+        }
+      }
+    },
+    "Dishes that only appear on it go too, except the ones you edited.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "También desaparecen los platos que solo están en ella, salvo los que hayas editado."
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo"
+          }
+        }
+      }
+    },
+    "Don’t Allow": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No permitir"
+          }
+        }
+      }
+    },
+    "Edit": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar"
+          }
+        }
+      }
+    },
+    "Edit Dish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar plato"
+          }
+        }
+      }
+    },
+    "Eggs": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Huevos"
+          }
+        }
+      }
+    },
+    "Every generated picture is marked as AI. It shows the idea of the dish, not the real plate.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada imagen generada lleva la marca de IA. Muestra la idea del plato, no el plato real."
+          }
+        }
+      }
+    },
+    "Every menu, favorite, correction and photo will be removed from this device. This can’t be undone.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se borrarán de este dispositivo todas las cartas, favoritos, correcciones y fotos. No se puede deshacer."
+          }
+        }
+      }
+    },
+    "Example": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejemplo"
+          }
+        }
+      }
+    },
+    "Example of a menu where every dish has a photo": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejemplo de una carta con foto en cada plato"
+          }
+        }
+      }
+    },
+    "Example photo": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto de ejemplo"
+          }
+        }
+      }
+    },
+    "Favorites": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favoritos"
+          }
+        }
+      }
+    },
+    "Favorites, corrections and photos carry over between scans. Prices never do.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los favoritos, las correcciones y las fotos pasan de un escaneo a otro. Los precios, nunca."
+          }
+        }
+      }
+    },
+    "Fish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pescado"
+          }
+        }
+      }
+    },
+    "For dishes without a photo, sends the dish’s name, description and cuisine to our server and the image model it uses. Results are always marked as AI.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si un plato no tiene foto, envía su nombre, descripción y tipo de cocina a nuestro servidor y al modelo de imágenes que usa. El resultado siempre lleva la marca de IA."
+          }
+        }
+      }
+    },
+    "French": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Francesa"
+          }
+        }
+      }
+    },
+    "Galician": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gallega"
+          }
+        }
+      }
+    },
+    "Generate an Illustration": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generar una ilustración"
+          }
+        }
+      }
+    },
+    "German": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alemana"
+          }
+        }
+      }
+    },
+    "Gluten": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gluten"
+          }
+        }
+      }
+    },
+    "Gluten-free": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin gluten"
+          }
+        }
+      }
+    },
+    "Greek": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Griega"
+          }
+        }
+      }
+    },
+    "Halal": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halal"
+          }
+        }
+      }
+    },
+    "How it looks": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo se muestra"
+          }
+        }
+      }
+    },
+    "I Want This": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lo quiero"
+          }
+        }
+      }
+    },
+    "Import Menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importar carta"
+          }
+        }
+      }
+    },
+    "Indian": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "India"
+          }
+        }
+      }
+    },
+    "Indonesian": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indonesia"
+          }
+        }
+      }
+    },
+    "It needs a password. Take a screenshot of the menu and import that instead.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiene contraseña. Haz una captura de la carta e impórtala."
+          }
+        }
+      }
+    },
+    "Italian": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Italiana"
+          }
+        }
+      }
+    },
+    "Its scanned pages, corrections and favorites will be removed from this device.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se borrarán de este dispositivo sus páginas escaneadas, correcciones y favoritos."
+          }
+        }
+      }
+    },
+    "Japanese": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Japonesa"
+          }
+        }
+      }
+    },
+    "Korean": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coreana"
+          }
+        }
+      }
+    },
+    "Kosher": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kosher"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma"
+          }
+        }
+      }
+    },
+    "Layout": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista"
+          }
+        }
+      }
+    },
+    "License": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licencia"
+          }
+        }
+      }
+    },
+    "Links need a connection. Scanning paper menus works without one.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los enlaces necesitan conexión. Las cartas en papel se escanean sin ella."
+          }
+        }
+      }
+    },
+    "List": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista"
+          }
+        }
+      }
+    },
+    "Look for Photos Online": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar fotos en internet"
+          }
+        }
+      }
+    },
+    "Looking for a photo": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscando una foto"
+          }
+        }
+      }
+    },
+    "Looks Right": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Está bien"
+          }
+        }
+      }
+    },
+    "Lupin": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altramuces"
+          }
+        }
+      }
+    },
+    "Made by an image model to give you an idea. It is not a photo, and the real dish may look different.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creada por un modelo de imágenes para darte una idea. No es una foto y el plato real puede ser distinto."
+          }
+        }
+      }
+    },
+    "Marked %@. The scanned pages don’t explain what that means.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lleva la marca %@. Las páginas escaneadas no explican qué significa."
+          }
+        }
+      }
+    },
+    "Marked on the menu as": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicado en la carta como"
+          }
+        }
+      }
+    },
+    "Match": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coincidencia"
+          }
+        }
+      }
+    },
+    "Matched as": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identificado como"
+          }
+        }
+      }
+    },
+    "Menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carta"
+          }
+        }
+      }
+    },
+    "Menu Details": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detalles de la carta"
+          }
+        }
+      }
+    },
+    "Menu Link": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enlace de la carta"
+          }
+        }
+      }
+    },
+    "Menu Order": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orden de la carta"
+          }
+        }
+      }
+    },
+    "Menu link": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enlace de la carta"
+          }
+        }
+      }
+    },
+    "Menu without a name": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carta sin nombre"
+          }
+        }
+      }
+    },
+    "Menus are stored only on this device and in its backups.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las cartas se guardan solo en este dispositivo y en sus copias de seguridad."
+          }
+        }
+      }
+    },
+    "Mexican": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mexicana"
+          }
+        }
+      }
+    },
+    "Middle Eastern": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De Oriente Medio"
+          }
+        }
+      }
+    },
+    "Milk": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lácteos"
+          }
+        }
+      }
+    },
+    "Molluscs": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moluscos"
+          }
+        }
+      }
+    },
+    "More": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más"
+          }
+        }
+      }
+    },
+    "Moroccan": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marroquí"
+          }
+        }
+      }
+    },
+    "Mustard": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostaza"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre"
+          }
+        }
+      }
+    },
+    "New Section": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nueva sección"
+          }
+        }
+      }
+    },
+    "No dishes found": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontraron platos"
+          }
+        }
+      }
+    },
+    "No favorites yet": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay favoritos"
+          }
+        }
+      }
+    },
+    "No matching dishes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún plato coincide"
+          }
+        }
+      }
+    },
+    "No price was found": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontró el precio"
+          }
+        }
+      }
+    },
+    "No reliable photo of this dish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay una foto fiable de este plato"
+          }
+        }
+      }
+    },
+    "Not a Dish, Remove": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No es un plato, quitar"
+          }
+        }
+      }
+    },
+    "Not on the menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No está en la carta"
+          }
+        }
+      }
+    },
+    "Nothing found. Try a shorter or more general name.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin resultados. Prueba con un nombre más corto o general."
+          }
+        }
+      }
+    },
+    "Nuts": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frutos de cáscara"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "On Your List": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En tu lista"
+          }
+        }
+      }
+    },
+    "On the menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En la carta"
+          }
+        }
+      }
+    },
+    "On the page": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En la página"
+          }
+        }
+      }
+    },
+    "On your device": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En tu dispositivo"
+          }
+        }
+      }
+    },
+    "Online": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En internet"
+          }
+        }
+      }
+    },
+    "Online photos can be turned off in Settings. Deleting a menu deletes its scans. Deleting the app deletes everything.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes desactivar las fotos de internet en Ajustes. Al eliminar una carta se borran sus escaneos. Al eliminar la app se borra todo."
+          }
+        }
+      }
+    },
+    "Only marks printed on the menu count, so a dish may fit without saying so. Ask the staff.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo cuentan las marcas impresas en la carta: un plato puede cumplir sin indicarlo. Pregunta al personal."
+          }
+        }
+      }
+    },
+    "Only what the words mean. The staff can tell you how it is made here.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo el significado de las palabras. El personal puede decirte cómo lo hacen aquí."
+          }
+        }
+      }
+    },
+    "Open Website": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir sitio web"
+          }
+        }
+      }
+    },
+    "Opening menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abriendo la carta"
+          }
+        }
+      }
+    },
+    "Openly licensed photos": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotos con licencia abierta"
+          }
+        }
+      }
+    },
+    "Opens the camera to scan a restaurant menu.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la cámara para escanear la carta de un restaurante."
+          }
+        }
+      }
+    },
+    "Opens the page once and reads it on your device. Web pages, PDFs and images work.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la página una vez y la lee en tu dispositivo. Funciona con páginas web, PDF e imágenes."
+          }
+        }
+      }
+    },
+    "Order": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orden"
+          }
+        }
+      }
+    },
+    "Organic": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ecológico"
+          }
+        }
+      }
+    },
+    "Other dishes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otros platos"
+          }
+        }
+      }
+    },
+    "PDF or Image File": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archivo PDF o imagen"
+          }
+        }
+      }
+    },
+    "Page %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Página %lld"
+          }
+        }
+      }
+    },
+    "Page options": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opciones de la página"
+          }
+        }
+      }
+    },
+    "Pages": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Páginas"
+          }
+        }
+      }
+    },
+    "Peanuts": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cacahuetes"
+          }
+        }
+      }
+    },
+    "Peruvian": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peruana"
+          }
+        }
+      }
+    },
+    "Photo Credits": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créditos de las fotos"
+          }
+        }
+      }
+    },
+    "Photo of a similar dish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto de un plato parecido"
+          }
+        }
+      }
+    },
+    "Photo of this dish on the scanned menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto de este plato en la carta escaneada"
+          }
+        }
+      }
+    },
+    "Photos": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotos"
+          }
+        }
+      }
+    },
+    "Photos come from Wikimedia Commons and from works found through Openverse, under the licenses shown with each picture. They may be cropped to fit.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las fotos proceden de Wikimedia Commons y de obras encontradas con Openverse, con la licencia indicada en cada imagen. Pueden estar recortadas."
+          }
+        }
+      }
+    },
+    "Photos couldn’t be loaded.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudieron cargar las fotos."
+          }
+        }
+      }
+    },
+    "Picture": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imagen"
+          }
+        }
+      }
+    },
+    "Pictures show the kind of dish and may differ from what the restaurant serves. Prices are as scanned. For allergies, ask the staff.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las imágenes muestran el tipo de plato y pueden diferir de lo que sirve el restaurante. Los precios son los escaneados. En caso de alergia, pregunta al personal."
+          }
+        }
+      }
+    },
+    "Point the camera at the QR code on your table.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apunta la cámara al código QR de tu mesa."
+          }
+        }
+      }
+    },
+    "Portion (optional)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ración (opcional)"
+          }
+        }
+      }
+    },
+    "Portuguese": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portuguesa"
+          }
+        }
+      }
+    },
+    "Price": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Precio"
+          }
+        }
+      }
+    },
+    "Price: High to Low": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Precio: de mayor a menor"
+          }
+        }
+      }
+    },
+    "Price: Low to High": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Precio: de menor a mayor"
+          }
+        }
+      }
+    },
+    "Printed date": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha impresa"
+          }
+        }
+      }
+    },
+    "Printed notes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notas impresas"
+          }
+        }
+      }
+    },
+    "Privacy": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacidad"
+          }
+        }
+      }
+    },
+    "Privacy Policy": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Política de privacidad"
+          }
+        }
+      }
+    },
+    "Published by the restaurant for this dish.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publicada por el restaurante para este plato."
+          }
+        }
+      }
+    },
+    "QR Code": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código QR"
+          }
+        }
+      }
+    },
+    "Read Menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer carta"
+          }
+        }
+      }
+    },
+    "Read That Menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer esa carta"
+          }
+        }
+      }
+    },
+    "Read This Menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer esta carta"
+          }
+        }
+      }
+    },
+    "Read from the page, not verified.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leído en la página, sin verificar."
+          }
+        }
+      }
+    },
+    "Read more on Wikipedia": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer más en Wikipedia"
+          }
+        }
+      }
+    },
+    "Reading menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leyendo la carta"
+          }
+        }
+      }
+    },
+    "Reading page %lld of %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leyendo la página %1$lld de %2$lld"
+          }
+        }
+      }
+    },
+    "Remove Downloaded Photos": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar fotos descargadas"
+          }
+        }
+      }
+    },
+    "Remove Duplicate": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar duplicado"
+          }
+        }
+      }
+    },
+    "Remove Page": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar página"
+          }
+        }
+      }
+    },
+    "Remove Photos": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar fotos"
+          }
+        }
+      }
+    },
+    "Remove downloaded photos?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Borrar las fotos descargadas?"
+          }
+        }
+      }
+    },
+    "Remove from Favorites": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar de favoritos"
+          }
+        }
+      }
+    },
+    "Remove from favorites": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar de favoritos"
+          }
+        }
+      }
+    },
+    "Remove this page?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Quitar esta página?"
+          }
+        }
+      }
+    },
+    "Replace from Photos": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sustituir desde Fotos"
+          }
+        }
+      }
+    },
+    "Restaurant": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurante"
+          }
+        }
+      }
+    },
+    "Restaurant name": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre del restaurante"
+          }
+        }
+      }
+    },
+    "Restaurant’s photo": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto del restaurante"
+          }
+        }
+      }
+    },
+    "Same dish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El mismo plato"
+          }
+        }
+      }
+    },
+    "Same dish, sides may differ": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El mismo plato; la guarnición puede variar"
+          }
+        }
+      }
+    },
+    "Sample": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejemplo"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar"
+          }
+        }
+      }
+    },
+    "Scan Again": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escanear de nuevo"
+          }
+        }
+      }
+    },
+    "Scan Menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escanear carta"
+          }
+        }
+      }
+    },
+    "Scan a Menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escanear una carta"
+          }
+        }
+      }
+    },
+    "Scan a menu and see what every dish looks like.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escanea una carta y mira cómo es cada plato."
+          }
+        }
+      }
+    },
+    "Scan with Camera": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escanear con la cámara"
+          }
+        }
+      }
+    },
+    "Scanned": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escaneada"
+          }
+        }
+      }
+    },
+    "Scanned page with this dish marked": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Página escaneada con este plato marcado"
+          }
+        }
+      }
+    },
+    "Scanned pages": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Páginas escaneadas"
+          }
+        }
+      }
+    },
+    "Scanning, reading, translating and explaining menus happen on your device. Menus, scans and favorites are never uploaded.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las cartas se escanean, leen, traducen y explican en tu dispositivo. Las cartas, los escaneos y los favoritos nunca se suben."
+          }
+        }
+      }
+    },
+    "Scans of this menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escaneos de esta carta"
+          }
+        }
+      }
+    },
+    "Search dishes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar platos"
+          }
+        }
+      }
+    },
+    "Search for a dish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar un plato"
+          }
+        }
+      }
+    },
+    "Section": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sección"
+          }
+        }
+      }
+    },
+    "See on Menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver en la carta"
+          }
+        }
+      }
+    },
+    "Sends dish names to Wikimedia and Openverse to find openly licensed photos. Nothing else about your menu leaves this device.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envía los nombres de los platos a Wikimedia y Openverse para encontrar fotos con licencia abierta. Nada más de la carta sale de este dispositivo."
+          }
+        }
+      }
+    },
+    "Sesame": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sésamo"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        }
+      }
+    },
+    "Share Dish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartir plato"
+          }
+        }
+      }
+    },
+    "Share as PDF": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartir como PDF"
+          }
+        }
+      }
+    },
+    "Show No Photo": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No mostrar foto"
+          }
+        }
+      }
+    },
+    "Shows a similar dish, not this one. The restaurant’s version may look quite different.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muestra un plato parecido, no este. El del restaurante puede ser bastante distinto."
+          }
+        }
+      }
+    },
+    "Shows dishes one at a time, for deciding at the table": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muestra los platos de uno en uno, para decidir en la mesa"
+          }
+        }
+      }
+    },
+    "Shows this kind of dish, not this restaurant’s plate. Yours may look different.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muestra este tipo de plato, no el de este restaurante. El tuyo puede ser distinto."
+          }
+        }
+      }
+    },
+    "Shows where the picture comes from": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muestra de dónde viene la imagen"
+          }
+        }
+      }
+    },
+    "Similar": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parecido"
+          }
+        }
+      }
+    },
+    "Similar dish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plato parecido"
+          }
+        }
+      }
+    },
+    "Some text was hard to read.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parte del texto no se leía bien."
+          }
+        }
+      }
+    },
+    "Something went wrong while reading it. Nothing was saved.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algo falló al leerla. No se ha guardado nada."
+          }
+        }
+      }
+    },
+    "Sort and Filter": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordenar y filtrar"
+          }
+        }
+      }
+    },
+    "Source": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Origen"
+          }
+        }
+      }
+    },
+    "Soy": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soja"
+          }
+        }
+      }
+    },
+    "Spanish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Española"
+          }
+        }
+      }
+    },
+    "Spicy": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picante"
+          }
+        }
+      }
+    },
+    "Stated by the restaurant’s website.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicado en la web del restaurante."
+          }
+        }
+      }
+    },
+    "Storage": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Almacenamiento"
+          }
+        }
+      }
+    },
+    "Sulphites": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sulfitos"
+          }
+        }
+      }
+    },
+    "Support": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayuda"
+          }
+        }
+      }
+    },
+    "Tap the heart on a dish to keep it here.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca el corazón de un plato para guardarlo aquí."
+          }
+        }
+      }
+    },
+    "Thai": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailandesa"
+          }
+        }
+      }
+    },
+    "The camera isn’t available": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La cámara no está disponible"
+          }
+        }
+      }
+    },
+    "The changes couldn’t be saved": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudieron guardar los cambios"
+          }
+        }
+      }
+    },
+    "The dish’s name, its description and its cuisine, to our server and the image model it uses.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El nombre del plato, su descripción y su tipo de cocina, a nuestro servidor y al modelo de imágenes que usa."
+          }
+        }
+      }
+    },
+    "The language may need to be downloaded first. Check your connection and try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puede que haya que descargar antes el idioma. Comprueba la conexión e inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "The menu couldn’t be read": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo leer la carta"
+          }
+        }
+      }
+    },
+    "The menu is probably at %@.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La carta estará probablemente en %@."
+          }
+        }
+      }
+    },
+    "The page didn’t open": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La página no se abrió"
+          }
+        }
+      }
+    },
+    "The picture couldn’t be used": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo usar la imagen"
+          }
+        }
+      }
+    },
+    "The picture may be cropped to fit.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La imagen puede estar recortada."
+          }
+        }
+      }
+    },
+    "The price was hard to read": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El precio no se leía bien"
+          }
+        }
+      }
+    },
+    "The site may be down, or it may not allow secure connections.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puede que el sitio no funcione o que no admita conexiones seguras."
+          }
+        }
+      }
+    },
+    "The text was hard to read": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El texto no se leía bien"
+          }
+        }
+      }
+    },
+    "There is no account, no advertising and no tracking.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay cuentas, ni publicidad, ni rastreo."
+          }
+        }
+      }
+    },
+    "There’s a QR code here": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aquí hay un código QR"
+          }
+        }
+      }
+    },
+    "These are the names on the menu, so you can show this to the staff.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son los nombres de la carta, así que puedes enseñárselo al personal."
+          }
+        }
+      }
+    },
+    "They will be downloaded again when you open a menu. Photos you added stay.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se descargarán de nuevo al abrir una carta. Las fotos que hayas añadido se conservan."
+          }
+        }
+      }
+    },
+    "This PDF is locked": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este PDF está protegido"
+          }
+        }
+      }
+    },
+    "This app uses the Openverse API but is not endorsed or certified by Openverse. It is not affiliated with the Wikimedia Foundation.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta app usa la API de Openverse, pero no cuenta con su respaldo ni certificación. No está afiliada a la Fundación Wikimedia."
+          }
+        }
+      }
+    },
+    "This code isn’t a web link.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este código no es un enlace web."
+          }
+        }
+      }
+    },
+    "This device can’t scan with a camera. You can still import photos, a PDF or a link.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este dispositivo no puede escanear con la cámara. Puedes importar fotos, un PDF o un enlace."
+          }
+        }
+      }
+    },
+    "This file can’t be read": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede leer este archivo"
+          }
+        }
+      }
+    },
+    "This may be the same dish twice": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puede que sea el mismo plato dos veces"
+          }
+        }
+      }
+    },
+    "This menu is empty": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta carta está vacía"
+          }
+        }
+      }
+    },
+    "This one": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta"
+          }
+        }
+      }
+    },
+    "This page is no longer stored": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta página ya no está guardada"
+          }
+        }
+      }
+    },
+    "To find photos, the app sends the names of dishes to Wikimedia and Openverse. Like any website, they see your IP address.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para encontrar fotos, la app envía los nombres de los platos a Wikimedia y Openverse. Como cualquier sitio web, ven tu dirección IP."
+          }
+        }
+      }
+    },
+    "Translate": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traducir"
+          }
+        }
+      }
+    },
+    "Translate Descriptions": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traducir descripciones"
+          }
+        }
+      }
+    },
+    "Translation isn’t available": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La traducción no está disponible"
+          }
+        }
+      }
+    },
+    "Try Again": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reintentar"
+          }
+        }
+      }
+    },
+    "Try It with a Sample Menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probar con una carta de ejemplo"
+          }
+        }
+      }
+    },
+    "Try again with the whole page in view, flat, and without glare. Handwritten menus work best up close.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prueba otra vez con la página entera, plana y sin reflejos. Las cartas escritas a mano se leen mejor de cerca."
+          }
+        }
+      }
+    },
+    "Turkish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turca"
+          }
+        }
+      }
+    },
+    "Use My Own Photo": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar una foto mía"
+          }
+        }
+      }
+    },
+    "Use a photo, a screenshot or a PDF.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa una foto, una captura o un PDF."
+          }
+        }
+      }
+    },
+    "Usually made with %@. This kitchen may do it differently.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suele llevar %@. Esta cocina puede hacerlo de otra forma."
+          }
+        }
+      }
+    },
+    "Valencian": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valenciana"
+          }
+        }
+      }
+    },
+    "Vegan": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vegano"
+          }
+        }
+      }
+    },
+    "Vegetarian": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vegetariano"
+          }
+        }
+      }
+    },
+    "Venezuelan": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Venezolana"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versión"
+          }
+        }
+      }
+    },
+    "Vietnamese": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vietnamita"
+          }
+        }
+      }
+    },
+    "View Original": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver original"
+          }
+        }
+      }
+    },
+    "Visual Menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visual Menu"
+          }
+        }
+      }
+    },
+    "Web Link": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enlace web"
+          }
+        }
+      }
+    },
+    "What is sent": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qué se envía"
+          }
+        }
+      }
+    },
+    "What it is": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qué es"
+          }
+        }
+      }
+    },
+    "What stays here": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qué se queda aquí"
+          }
+        }
+      }
+    },
+    "When no photo of a dish exists, an AI service can draw one.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si no existe una foto de un plato, un servicio de IA puede dibujarlo."
+          }
+        }
+      }
+    },
+    "When you import a link, the app opens that page once without cookies.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Al importar un enlace, la app abre esa página una vez y sin cookies."
+          }
+        }
+      }
+    },
+    "Words on the menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palabras de la carta"
+          }
+        }
+      }
+    },
+    "You can change this at any time in Settings.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes cambiarlo cuando quieras en Ajustes."
+          }
+        }
+      }
+    },
+    "You can still edit any dish later.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes editar cualquier plato más adelante."
+          }
+        }
+      }
+    },
+    "Your List": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu lista"
+          }
+        }
+      }
+    },
+    "Your List (%lld)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu lista (%lld)"
+          }
+        }
+      }
+    },
+    "Your control": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tú decides"
+          }
+        }
+      }
+    },
+    "Your list is empty": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu lista está vacía"
+          }
+        }
+      }
+    },
+    "Your photo": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu foto"
+          }
+        }
+      }
+    },
+    "Your scans, prices, the restaurant’s name, your location and anything about you.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus escaneos, los precios, el nombre del restaurante, tu ubicación y cualquier dato sobre ti."
+          }
+        }
+      }
+    },
+    "Yours": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuya"
+          }
+        }
+      }
+    },
+    "You’re offline": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No tienes conexión"
+          }
+        }
+      }
+    },
+    "from %@": {
+      "comment": "Lowest of several prices of a dish",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "desde %@"
+          }
+        }
+      }
+    },
+    "restaurant.com/menu": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "restaurante.com/carta"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

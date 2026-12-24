@@ -1,0 +1,12 @@
+.DS_Store
+build/
+DerivedData/
+.build/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+Config/Local.xcconfig
+node_modules/
+.wrangler/
+.dev.vars
+*.xcresult

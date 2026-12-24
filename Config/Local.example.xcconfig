@@ -1,0 +1,6 @@
+// Copy to Config/Local.xcconfig and fill in. No secrets belong here: everything in an app binary is public.
+DEVELOPMENT_TEAM = ABCDE12345
+IMAGE_API_HOST = visual-menu-images.example.workers.dev
+API_CONTACT = https:/$()/example.com/contact
+PRIVACY_POLICY_HOST_PATH = example.com/visual-menu/privacy
+SUPPORT_HOST_PATH = example.com/visual-menu/support

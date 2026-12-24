@@ -1,0 +1,16 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Scan a menu with ${applicationName}": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escanear una carta con ${applicationName}"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

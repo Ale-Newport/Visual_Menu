@@ -1,0 +1,18 @@
+{
+  "name": "visual-menu-images",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "ai": { "binding": "AI" },
+  "r2_buckets": [{ "binding": "IMAGES", "bucket_name": "visual-menu-dish-images" }],
+  "durable_objects": { "bindings": [{ "name": "STUDIO", "class_name": "Studio" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Studio"] }],
+  "ratelimits": [{ "name": "PER_ADDRESS", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } }],
+  "vars": {
+    // Which entry of src/providers.js draws the pictures.
+    "IMAGE_PROVIDER": "workers-ai-flux",
+    // New pictures per day over all users. This is the spending limit.
+    "DAILY_LIMIT": "500"
+  },
+  // Errors only: automatic request logs would keep addresses.
+  "observability": { "logs": { "enabled": true, "invocation_logs": false } }
+}

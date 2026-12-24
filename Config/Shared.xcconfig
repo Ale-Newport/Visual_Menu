@@ -1,0 +1,15 @@
+// Values shared by every build. Personal or environment-specific values live in Local.xcconfig, which git ignores.
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1
+PRODUCT_BUNDLE_IDENTIFIER = com.alenewport.visualmenu
+DEVELOPMENT_TEAM =
+
+// Host of the image generation server, without a scheme. Empty turns AI images off everywhere in the app.
+IMAGE_API_HOST =
+// Public contact (page or address) sent in the User-Agent to Wikimedia and Openverse, as their policies request.
+API_CONTACT =
+// Shown in Settings and required by App Store review.
+PRIVACY_POLICY_HOST_PATH =
+SUPPORT_HOST_PATH =
+
+#include? "Local.xcconfig"
