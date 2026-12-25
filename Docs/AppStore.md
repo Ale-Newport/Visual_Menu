@@ -6,7 +6,7 @@ The app has not been submitted, signed for distribution or reviewed by Apple.
 
 **You need to do these**
 - [ ] Join the Apple Developer Program and set `DEVELOPMENT_TEAM` in `Config/Local.xcconfig`.
-- [ ] Decide the bundle identifier (now `com.alenewport.visualmenu` in `Config/Shared.xcconfig`) and register it.
+- [ ] Decide the bundle identifier (now `com.alejandronewport.visualmenu` in `Config/Shared.xcconfig`) and register it.
 - [ ] Check that the name "Visual Menu" is free in App Store Connect. It is generic, so have a second choice ready.
 - [ ] Publish the [privacy policy](PrivacyPolicy.md) and a support page, and set `PRIVACY_POLICY_HOST_PATH` and `SUPPORT_HOST_PATH`. Review requires both.
 - [ ] Set `API_CONTACT` to a public contact page. Wikimedia and Openverse ask heavy users to be reachable.

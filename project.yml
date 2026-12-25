@@ -1,6 +1,6 @@
 name: VisualMenu
 options:
-  bundleIdPrefix: com.alenewport
+  bundleIdPrefix: com.alejandronewport
   deploymentTarget: { iOS: "26.0" }
   developmentLanguage: en
   createIntermediateGroups: true
@@ -57,7 +57,7 @@ targets:
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
-        PRODUCT_BUNDLE_IDENTIFIER: com.alenewport.visualmenu.tests
+        PRODUCT_BUNDLE_IDENTIFIER: com.alejandronewport.visualmenu.tests
         SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
   VisualMenuUITests:
     type: bundle.ui-testing
@@ -67,7 +67,7 @@ targets:
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
-        PRODUCT_BUNDLE_IDENTIFIER: com.alenewport.visualmenu.uitests
+        PRODUCT_BUNDLE_IDENTIFIER: com.alejandronewport.visualmenu.uitests
 schemes:
   VisualMenu:
     build: { targets: { VisualMenu: all } }
